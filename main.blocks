@@ -1,4 +1,1 @@
-<xml xmlns="http://www.w3.org/1999/xhtml">
-  <block type="pxt-on-start"></block>
-  <block type="device_forever"></block>
-</xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="}NZe(8m%2{MkS.r(38Jz" x="20" y="20"><statement name="HANDLER"><block type="device_plot" id="0HyFacVH]xY.!qd/]O;+"><value name="x"><shadow type="math_number_minmax" id="J1];p1=mO.Hi!qP;8=sr"><mutation min="0" max="4" label="X" precision="1"></mutation><field name="SLIDER">2</field></shadow></value><value name="y"><shadow type="math_number_minmax" id="GL0v}F0AtHtu,9-+U$=y"><mutation min="0" max="4" label="Y" precision="1"></mutation><field name="SLIDER">2</field></shadow></value></block></statement></block><block type="device_forever" id=",$:-lzdi;cZ%:CE7O!f7" x="225" y="20"></block></xml>
